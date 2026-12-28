@@ -1,6 +1,6 @@
 # Local port status
 
-Target: Automobility (UNOFFICIAL), NeoForge 1.21.1. This repository is a separate working copy; the user's existing Automobility checkout and main game profile were not modified. The production JAR `Automobility-Vanilla-Vehicles-UNOFFICIAL-NeoForge-1.21.1-alpha.jar` is publicly listed on CurseForge as Alpha under project 1702208, file 9640288: https://www.curseforge.com/minecraft/mc-mods/automobility-unofficial/files/9640288. The local-test ZIP is a separate artifact. The matching Modrinth project remains rejected and has not been resubmitted while its moderation issue is unresolved.
+Target: Automobility (UNOFFICIAL), NeoForge 1.21.1. This repository is a separate working copy; the user's existing Automobility checkout and main game profile were not modified. The tested source is public at https://github.com/JustHari01/Vanilla-Vehicles-Automobility-1.21.1-Port. CurseForge file #9640288 is now publicly listed as Alpha on the existing Automobility (UNOFFICIAL) project #1702208: https://www.curseforge.com/minecraft/mc-mods/automobility-unofficial/files/9640288. This is the production JAR, separate from the private local-test ZIP. The matching Modrinth project remains rejected and has not been resubmitted while its moderation issue is unresolved.
 
 ## Source assets and visual fidelity
 
@@ -23,4 +23,5 @@ This checks transferred source data, not visual parity between Bedrock and Java.
 
 ## Limits
 
-This local test does not cover the user's full installed modpack, every in-game GUI path, or all Bedrock visual/material behavior. Use a copied instance and copied world. The local-test ZIP is not a public release and has not been uploaded.
+This local test does not cover the user's full installed modpack, every in-game GUI path, or all Bedrock visual/material behavior. Use a copied instance and copied world. The local-test ZIP remains private. The production JAR is publicly listed on CurseForge as Alpha under file #9640288. The page does not establish full modpack compatibility or exact Bedrock visual parity.
+
